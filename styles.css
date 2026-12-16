@@ -197,3 +197,46 @@ h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
   .brand-name { font-size: 1.2rem; }
   .brand-mark { height: 44px; }
 }
+
+/* License bar */
+.license-bar { background: var(--ink); color: var(--cream); font-size: 0.66rem; letter-spacing: 0.24em; text-transform: uppercase; }
+.license-bar-inner { display: flex; justify-content: center; align-items: center; gap: 12px; min-height: 34px; flex-wrap: wrap; text-align: center; }
+.license-bar .dot { color: #8a8272; }
+
+/* Hero trust row */
+.trust { list-style: none; display: flex; gap: 32px; margin-top: 2.4rem; padding-top: 1.6rem; border-top: 1px solid var(--line); flex-wrap: wrap; }
+.trust li { font-size: 0.8rem; color: var(--muted); }
+.trust strong { display: block; color: var(--ink); font-weight: 500; font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; margin-bottom: 2px; }
+
+/* Four services */
+.cards-4 { grid-template-columns: repeat(2, 1fr); }
+
+/* Process steps */
+.steps { list-style: none; display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+.steps li { background: var(--white); border: 1px solid var(--line); padding: 32px 26px; border-radius: var(--radius); }
+.step-num { display: block; font-family: var(--serif); font-size: 2.2rem; color: var(--muted); line-height: 1; margin-bottom: 14px; }
+.steps p { color: var(--muted); font-size: 0.92rem; }
+
+/* Contact license note */
+.license-note { margin-top: 28px; font-size: 0.7rem; letter-spacing: 0.24em; text-transform: uppercase; color: var(--muted); }
+
+/* Sticky call bar (phones only) */
+.call-bar { display: none; }
+
+@media (max-width: 860px) {
+  .steps { grid-template-columns: 1fr 1fr; }
+  .cards-4 { grid-template-columns: 1fr; }
+  .trust { justify-content: center; }
+  .call-bar {
+    display: block; position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+    background: var(--ink); color: var(--cream); text-align: center; text-decoration: none;
+    padding: 16px 12px calc(16px + env(safe-area-inset-bottom));
+    font-size: 0.74rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase;
+  }
+  .site-footer { padding-bottom: 80px; }
+}
+@media (max-width: 480px) {
+  .steps { grid-template-columns: 1fr; }
+  .license-bar { font-size: 0.58rem; letter-spacing: 0.16em; }
+  .license-bar .dot { display: none; }
+}
